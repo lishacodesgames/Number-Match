@@ -32,10 +32,15 @@ There is no end to the game, there can be as many stages as you like.
 
 ## How to use
 
-### Clone & Build
+### Clone
+This repository uses raylib as a submodule, so if cloning from the terminal, the `--shallow-submodules` flag must be used.
 ```bash
 git clone --recursive --shallow-submodules https://github.com/lishacodesgames/Number-Match.git
-cd Number-Match
+```
+
+### Build
+Make sure to run from the root directory.
+```
 cmake --preset Release
 cmake --build --preset Release
 ```
@@ -59,8 +64,8 @@ bin\Release\NumberMatch.exe
 ```
 
 **Note:** <br> 
-- Make sure you're running from the repo directory `Number-Match/`
 - Make sure you have cmake and ninja in your path variables
+- Ignore the raylib warnings
 
 ### Linux Dependencies
 Raylib requires a lot of libraries that are built-in on Mac and Windows. <br>
